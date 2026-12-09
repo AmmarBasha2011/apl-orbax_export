@@ -1,20 +1,20 @@
 {
-  "name": "orbax_export",
-  "package": "orbax-export",
-  "version": "1.0.0",
-  "title": "مكتبة orbax_export — مكتبة orbax للغة APL للغة APL",
-  "description": "مكتبة orbax للغة APL. كلمات عربية للغة APL تلف حزمة orbax.",
-  "entry": "orbax_export_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "orbax-export"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "orbax_export"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-orbax_export"
+ "name": "orbax_export",
+ "package": "orbax-export",
+ "version": "1.0.0",
+ "title": "مكتبة orbax_export للغة APL",
+ "description": "مكتبة orbax للغة APL. كلمات عربية للغة APL تلف حزمة orbax.",
+ "entry": "orbax_export_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "orbax-export"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "orbax_export"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-orbax_export"
 }
